@@ -6,9 +6,13 @@ Wellcome to evaluation project **eval-java-webapp-jdbc-aws-rds-orcl**
 # 1. Introduction
 This project is a technical evaluation project of the followings **technologies**, **infrastructures** and services:
 * Java
-* Java Web Application
+* Java Web Application - JSP/Servlet
 * Java JDBC
-* Amazon RDS - Oracle database
+* Amazon RDS databases
+  * Oracle
+  * SQLServer
+  * PostgreSQL
+  * MySQL
 
 # 2. Documentation
 
