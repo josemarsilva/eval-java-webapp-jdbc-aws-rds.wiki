@@ -35,3 +35,4 @@ Just do it!
 
 * [[http://www.agilemodeling.com/essays/agileDocumentationBestPractices.htm]]
 * [[http://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a812038]]
+* [Solution for issue trying to condigure Tomcat 8 under Eclipse Mars 2](https://stackoverflow.com/questions/37024876/how-to-use-tomcat-8-5-x-and-tomee-7-x-with-eclipse)
