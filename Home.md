@@ -23,10 +23,12 @@ This project is a technical evaluation project of the followings technologies, i
 ## 2.2. Deploy Diagram
 ![DeployDiagram](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployDiagram.png)
 
+
 ## 2.3. Database Model Diagram
+![DbModelDbDesigner4](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DbModelDbDesigner4.png)
+
 
 # 3. Project
-![DbModelDbDesigner4](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DbModelDbDesigner4.png)
 
 ## 3.1. Prerequisites
 
