@@ -105,4 +105,4 @@ Run As >> Run on Server
 * [[http://www.agilemodeling.com/essays/agileDocumentationBestPractices.htm]]
 * [[http://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a812038]]
 * [Configure Tomcat 8 on Eclipse Mars 2](http://o7planning.org/en/10209/installing-and-configuring-tomcat-server-in-eclipse)
-* [Solution for issue trying to condigure Tomcat 8 under Eclipse Mars 2](https://stackoverflow.com/questions/37024876/how-to-use-tomcat-8-5-x-and-tomee-7-x-with-eclipse)
+* [Solution for issue trying to configure Tomcat 8 on Eclipse Mars 2](https://stackoverflow.com/questions/37024876/how-to-use-tomcat-8-5-x-and-tomee-7-x-with-eclipse)
