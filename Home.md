@@ -17,8 +17,11 @@ This project is a technical evaluation project of the followings technologies, i
 # 2. Documentation
 
 ## 2.1. Use Case Diagram
+![UseCaseDiagram](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/UseCaseDiagram.png)
+
 
 ## 2.2. Deploy Diagram
+![DeployDiagram](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployDiagram.png)
 
 ## 2.3. Database Model Diagram
 
@@ -95,6 +98,7 @@ Run As >> Run on Server
 
 * Open url on your browser "http://localhost:8080/eval-java-webapp-jdbc-aws-rds" and you should see something like this
 
+![HomePageShouldBeLikeThis](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/HomePageShouldBeLikeThis.PNG)
 
 # 4. References
 
