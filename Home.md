@@ -33,7 +33,34 @@ This project is a technical evaluation project of the followings technologies, i
 * [Eclipse Mars 2](http://www.eclipse.org/downloads/packages/release/Mars/2) for development
 
 ## 3.2. Development
-Just do it!
+
+### 3.2.1. Getting Source Code
+
+* Download from git repository:
+
+```
+C:\MyGitHomeProject> git clone https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds.git
+```
+
+### 3.2.2. Launching a Oracle instance on Amazon AWS RDS
+Follow Steps:
+* Open [Amazon AWS Management Console](https://console.aws.amazon.com/console/home)
+* Expand "All services" menu
+* Click on "Database >> RDS" service
+* On "Amazon AWS RDS Console" click on "Launch a Db Instance" or findout your already running RDS instance
+* Click on your running instance details to **get** *connect string configuration values*
+```
+Connect Endpoint: db-treina-oracle.cfjmox99qzpa.us-east-1.rds.amazonaws.com
+Port            : 1521
+DB Name         : ORCL
+Username        : master
+Password        : ********
+```
+
+
+### 3.2.3. Configure your source code with *connect string configuration values* got
+* 
+
 
 # 4. References
 
