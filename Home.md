@@ -16,15 +16,15 @@ This project is a technical evaluation project of the followings **technologies*
 
 # 2. Documentation
 
-# 2.1. Use Case Diagram
+## 2.1. Use Case Diagram
 
-# 2.2. Deploy Diagram
+## 2.2. Deploy Diagram
 
-# 2.3. Database Model Diagram
+## 2.3. Database Model Diagram
 
 # 3. Project
 
-3.1. Prerequisites
+## 3.1. Prerequisites
 
 * [[https://www.draw.io/]] for design documentation diagrams (UML Use Case)
 * [[https://dbdesigner.br.uptodown.com/windows]] for design documentation diagram (Database Model)
@@ -32,7 +32,7 @@ This project is a technical evaluation project of the followings **technologies*
 * *(Optional)* [Amazon AWS - ElasticBeanStalk Tomcat instance](https://aws.amazon.com/pt/elasticbeanstalk/) for development and run
 * [Eclipse Mars 2](http://www.eclipse.org/downloads/packages/release/Mars/2) for development
 
-3.2. Development
+## 3.2. Development
 Just do it!
 
 # 4. References
