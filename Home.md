@@ -84,6 +84,17 @@ Follow Steps:
             :
 ```
 
+### 3.2.4. Run your application on Tomcat Server in Eclipse
+Follow Steps:
+
+* Right click on your Eclipse project and
+
+```
+Run As >> Run on Server
+```
+
+* Open url on your browser "http://localhost:8080/eval-java-webapp-jdbc-aws-rds" and you should see something like this
+
 
 # 4. References
 
