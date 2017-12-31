@@ -44,6 +44,7 @@ C:\MyGitHomeProject> git clone https://github.com/josemarsilva/eval-java-webapp-
 
 ### 3.2.2. Launching a Oracle instance on Amazon AWS RDS
 Follow Steps:
+
 * Open [Amazon AWS Management Console](https://console.aws.amazon.com/console/home)
 * Expand "All services" menu
 * Click on "Database >> RDS" service
@@ -58,8 +59,30 @@ Password        : ********
 ```
 
 
-### 3.2.3. Configure your source code with *connect string configuration values* got
-* 
+### 3.2.3. Configure your source code with *connect string configuration values* you've got
+Follow Steps:
+
+* Edit ./src/conn/ConnectionUtils.java and make sure you are returning an **Oracle** connect
+
+```
+               :
+        // Here I using Oracle Database.
+        // (You can change to use another database.)
+        return OracleConnUtils.getOracleConnection();
+               :
+```
+
+* Edit ./src/conn/OracleConnUtils.java and configure with *connect string configuration values* you've got
+
+```
+            :
+       // Note: Change the connection parameters accordingly.
+       String hostName = "db-treina-oracle.cfjmox99qzpa.us-east-1.rds.amazonaws.com";
+       String sid = "ORCL";
+       String userName = "master";
+       String password = "********";
+            :
+```
 
 
 # 4. References
