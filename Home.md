@@ -4,7 +4,7 @@ Wellcome to evaluation project **eval-java-webapp-jdbc-aws-rds**
 
 
 # 1. Introduction
-This project is a technical evaluation project of the followings **technologies**, **infrastructures** and services:
+This project is a technical evaluation project of the followings technologies, infrastructures, architecture and services:
 * Java
 * Java Web Application - JSP/Servlet
 * Java JDBC
