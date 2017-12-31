@@ -29,9 +29,9 @@ This project is a technical evaluation project of the followings **technologies*
 * [Eclipse Mars 2](http://www.eclipse.org/downloads/packages/release/Mars/2) for development
 
 3.2. Development
-Nothing to say.
+Just do it!
 
-# 3. References
+# 4. References
 
 * [[http://www.agilemodeling.com/essays/agileDocumentationBestPractices.htm]]
 * [[http://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a812038]]
