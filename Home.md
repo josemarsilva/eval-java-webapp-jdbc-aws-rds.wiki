@@ -1,6 +1,6 @@
 # Welcome 
 
-Wellcome to evaluation project **eval-java-webapp-jdbc-aws-rds-orcl**
+Wellcome to evaluation project **eval-java-webapp-jdbc-aws-rds**
 
 
 # 1. Introduction
