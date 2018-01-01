@@ -13,6 +13,7 @@ This project is a technical evaluation project of the followings technologies, i
   * SQLServer
   * PostgreSQL
   * MySQL
+* Amazon Elastic Beanstalk
 
 # 2. Documentation
 
