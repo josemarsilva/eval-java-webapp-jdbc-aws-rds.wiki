@@ -101,9 +101,9 @@ Run As >> Run on Server
 
 ![EclipseMars2RightClickRunAsRunOnServer-1](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/EclipseMars2RightClickRunAsRunOnServer-1.png)
 
-![EclipseMars2RightClickRunAsRunOnServer-2](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/EclipseMars2RightClickRunAsRunOnServer-2.png)
+![EclipseMars2RightClickRunAsRunOnServer-2](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/EclipseMars2RightClickRunAsRunOnServer-2.PNG)
 
-![EclipseMars2RightClickRunAsRunOnServer-3](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/EclipseMars2RightClickRunAsRunOnServer-3.png)
+![EclipseMars2RightClickRunAsRunOnServer-3](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/EclipseMars2RightClickRunAsRunOnServer-3.PNG)
 
 
 * Open url on your browser "http://localhost:8080/eval-java-webapp-jdbc-aws-rds" and you should see something like this
