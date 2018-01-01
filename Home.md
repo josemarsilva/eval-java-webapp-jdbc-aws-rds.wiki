@@ -110,7 +110,10 @@ Run As >> Run on Server
 
 ![HomePageShouldBeLikeThis](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/HomePageShouldBeLikeThis.PNG)
 
-# 4. References
+# 4. Deployment
+
+
+# 5. References
 
 * [[http://www.agilemodeling.com/essays/agileDocumentationBestPractices.htm]]
 * [[http://o7planning.org/en/10285/create-a-simple-java-web-application-using-servlet-jsp-and-jdbc#a812038]]
