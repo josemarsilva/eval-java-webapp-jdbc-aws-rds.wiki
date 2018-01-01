@@ -32,11 +32,11 @@ This project is a technical evaluation project of the followings technologies, i
 
 ## 3.1. Prerequisites
 
-* [[https://www.draw.io/]] for design documentation diagrams (UML Use Case)
-* [[https://dbdesigner.br.uptodown.com/windows]] for design documentation diagram (Database Model)
+* [Eclipse Mars 2](http://www.eclipse.org/downloads/packages/release/Mars/2) for development
+* *(Optional)* [[https://www.draw.io/]] for design documentation diagrams (UML Use Case)
+* *(Optional)* [[https://dbdesigner.br.uptodown.com/windows]] for design documentation diagram (Database Model)
 * *(Optional)* [Amazon AWS - Oracle RDS instance](https://aws.amazon.com/pt/rds/oracle/) for development and run
 * *(Optional)* [Amazon AWS - ElasticBeanStalk Tomcat instance](https://aws.amazon.com/pt/elasticbeanstalk/) for development and run
-* [Eclipse Mars 2](http://www.eclipse.org/downloads/packages/release/Mars/2) for development
 
 ## 3.2. Development
 
