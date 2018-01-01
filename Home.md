@@ -112,6 +112,24 @@ Run As >> Run on Server
 ![HomePageShouldBeLikeThis](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/HomePageShouldBeLikeThis.PNG)
 
 # 4. Deployment
+Follow Steps:
+
+* In Amazon Elastic Beanstalk console launch a Tomcat PaaS (Plataform as a Service)
+
+![DeployWebAppIntoAwsElasticBeanstalk-1](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployWebAppIntoAwsElasticBeanstalk-1.PNG)
+
+* Click option to upload applicatgion war file
+
+![DeployWebAppIntoAwsElasticBeanstalk-2](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployWebAppIntoAwsElasticBeanstalk-2.PNG)
+
+* Upload application war filr
+
+![DeployWebAppIntoAwsElasticBeanstalk-3](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployWebAppIntoAwsElasticBeanstalk-3.PNG)
+
+* Open url of application
+
+![DeployWebAppIntoAwsElasticBeanstalk-4](https://github.com/josemarsilva/eval-java-webapp-jdbc-aws-rds/blob/master/doc/image/DeployWebAppIntoAwsElasticBeanstalk-4.PNG)
+
 
 
 # 5. References
